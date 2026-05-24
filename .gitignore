@@ -1,0 +1,13 @@
+# IDE files
+.vscode/
+
+# Project temporary and log files
+*.log
+state-summary.md
+scripts/
+notebooklm-py-light/
+gemini-api/
+
+# Operating system files
+Thumbs.db
+.DS_Store
